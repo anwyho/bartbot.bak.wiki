@@ -1,0 +1,1 @@
+Welcome to the bartbot wiki! This wiki is to be updated, but stay tuned! 📟 
